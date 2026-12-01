@@ -1,36 +1,12 @@
 {
- "2026-11-24": {
-  "DRVN": "small",
-  "SHOE": "small",
-  "BNAIW": "small",
-  "DLTR": "pinged",
-  "MDT": "pinged",
-  "BURL": "pinged",
-  "MOV": "small",
-  "BBY": "pinged",
-  "KSS": "pinged",
-  "DKS": "pinged",
-  "ADI": "pinged",
-  "DY": "pinged",
-  "SJM": "pinged",
-  "EMBC": "small",
-  "NTNX": "pinged",
-  "WDAY": "pinged",
-  "ADSK": "pinged",
-  "DELL": "pinged",
-  "CLSK": "small",
-  "AMBA": "small",
-  "HPQ": "pinged",
-  "GDRX": "small",
-  "LOCL": "small",
-  "EONR": "small",
-  "DSNY": "small"
- },
  "2026-11-25": {
   "IMKTA": "small",
   "URBN": "pinged"
  },
  "2026-11-27": {
   "LEDS": "small"
+ },
+ "2026-12-01": {
+  "CTRN": "small"
  }
 }
