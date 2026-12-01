@@ -7,6 +7,7 @@
   "LEDS": "small"
  },
  "2026-12-01": {
-  "CTRN": "small"
+  "CTRN": "small",
+  "VSTS": "small"
  }
 }
