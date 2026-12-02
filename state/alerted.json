@@ -1,8 +1,4 @@
 {
- "2026-11-25": {
-  "IMKTA": "small",
-  "URBN": "pinged"
- },
  "2026-11-27": {
   "LEDS": "small"
  },
@@ -10,5 +6,8 @@
   "CTRN": "small",
   "VSTS": "small",
   "SRTM": "small"
+ },
+ "2026-12-02": {
+  "DCI": "pinged"
  }
 }
