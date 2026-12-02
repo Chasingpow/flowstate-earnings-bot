@@ -8,6 +8,7 @@
   "SRTM": "small"
  },
  "2026-12-02": {
-  "DCI": "pinged"
+  "DCI": "pinged",
+  "SIG": "pinged"
  }
 }
