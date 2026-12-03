@@ -1,7 +1,4 @@
 {
- "2026-11-27": {
-  "LEDS": "small"
- },
  "2026-12-01": {
   "CTRN": "small",
   "VSTS": "small",
@@ -13,5 +10,8 @@
   "M": "pinged",
   "CXM": "small",
   "CBRL": "small"
+ },
+ "2026-12-03": {
+  "DXLG": "small"
  }
 }
