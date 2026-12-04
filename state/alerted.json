@@ -1,9 +1,4 @@
 {
- "2026-12-01": {
-  "CTRN": "small",
-  "VSTS": "small",
-  "SRTM": "small"
- },
  "2026-12-02": {
   "DCI": "pinged",
   "SIG": "pinged",
@@ -17,5 +12,8 @@
   "CAL": "small",
   "REX": "small",
   "HOV": "small"
+ },
+ "2026-12-04": {
+  "SHPH": "small"
  }
 }
