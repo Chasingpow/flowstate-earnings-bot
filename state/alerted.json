@@ -1,11 +1,4 @@
 {
- "2026-12-02": {
-  "DCI": "pinged",
-  "SIG": "pinged",
-  "M": "pinged",
-  "CXM": "small",
-  "CBRL": "small"
- },
  "2026-12-03": {
   "DXLG": "small",
   "BF-B": "pinged",
@@ -15,5 +8,8 @@
  },
  "2026-12-04": {
   "SHPH": "small"
+ },
+ "2026-12-08": {
+  "BRC": "pinged"
  }
 }
