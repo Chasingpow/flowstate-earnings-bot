@@ -1,11 +1,4 @@
 {
- "2026-12-03": {
-  "DXLG": "small",
-  "BF-B": "pinged",
-  "CAL": "small",
-  "REX": "small",
-  "HOV": "small"
- },
  "2026-12-04": {
   "SHPH": "small"
  },
@@ -17,5 +10,8 @@
   "YEXT": "small",
   "ASO": "pinged",
   "WLY": "pinged"
+ },
+ "2026-12-09": {
+  "JILL": "small"
  }
 }
