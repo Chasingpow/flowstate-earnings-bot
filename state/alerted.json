@@ -1,7 +1,4 @@
 {
- "2026-12-04": {
-  "SHPH": "small"
- },
  "2026-12-08": {
   "BRC": "pinged",
   "SAIL": "pinged",
@@ -16,5 +13,8 @@
   "PLAB": "small",
   "CHWY": "pinged",
   "CPB": "pinged"
+ },
+ "2026-12-10": {
+  "DLTH": "small"
  }
 }
