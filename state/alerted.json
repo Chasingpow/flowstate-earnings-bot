@@ -1,13 +1,4 @@
 {
- "2026-12-08": {
-  "BRC": "pinged",
-  "SAIL": "pinged",
-  "GIII": "small",
-  "CNM": "pinged",
-  "YEXT": "small",
-  "ASO": "pinged",
-  "WLY": "pinged"
- },
  "2026-12-09": {
   "JILL": "small",
   "PLAB": "small",
@@ -21,5 +12,8 @@
   "VRA": "small",
   "VRSA": "small",
   "LIVE": "small"
+ },
+ "2026-12-11": {
+  "FIZZ": "pinged"
  }
 }
