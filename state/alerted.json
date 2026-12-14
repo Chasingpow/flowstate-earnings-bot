@@ -1,10 +1,4 @@
 {
- "2026-12-09": {
-  "JILL": "small",
-  "PLAB": "small",
-  "CHWY": "pinged",
-  "CPB": "pinged"
- },
  "2026-12-10": {
   "DLTH": "small",
   "LOVE": "small",
@@ -15,5 +9,8 @@
  },
  "2026-12-11": {
   "FIZZ": "pinged"
+ },
+ "2026-12-14": {
+  "ZDGE": "small"
  }
 }
