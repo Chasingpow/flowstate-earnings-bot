@@ -1,16 +1,11 @@
 {
- "2026-12-10": {
-  "DLTH": "small",
-  "LOVE": "small",
-  "CIEN": "pinged",
-  "VRA": "small",
-  "VRSA": "small",
-  "LIVE": "small"
- },
  "2026-12-11": {
   "FIZZ": "pinged"
  },
  "2026-12-14": {
   "ZDGE": "small"
+ },
+ "2026-12-16": {
+  "ABM": "pinged"
  }
 }
