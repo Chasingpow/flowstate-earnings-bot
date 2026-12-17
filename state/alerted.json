@@ -1,7 +1,4 @@
 {
- "2026-12-11": {
-  "FIZZ": "pinged"
- },
  "2026-12-14": {
   "ZDGE": "small"
  },
@@ -13,5 +10,8 @@
   "MLKN": "small",
   "OPXS": "small",
   "LEN-B": "pinged"
+ },
+ "2026-12-17": {
+  "ACN": "pinged"
  }
 }
