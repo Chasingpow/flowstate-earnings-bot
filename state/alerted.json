@@ -18,6 +18,7 @@
   "FDS": "pinged",
   "FCELB": "small",
   "NMTC": "small",
-  "MU": "pinged"
+  "MU": "pinged",
+  "GTIM": "small"
  }
 }
