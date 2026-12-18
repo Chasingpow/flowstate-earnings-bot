@@ -1,7 +1,4 @@
 {
- "2026-12-14": {
-  "ZDGE": "small"
- },
  "2026-12-16": {
   "ABM": "pinged",
   "SDCH": "small",
@@ -25,5 +22,8 @@
   "NKE": "pinged",
   "FWDI": "small",
   "BB": "pinged"
+ },
+ "2026-12-18": {
+  "DRI": "pinged"
  }
 }
