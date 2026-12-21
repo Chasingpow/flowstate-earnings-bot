@@ -1,13 +1,4 @@
 {
- "2026-12-16": {
-  "ABM": "pinged",
-  "SDCH": "small",
-  "JBL": "pinged",
-  "TTC": "pinged",
-  "MLKN": "small",
-  "OPXS": "small",
-  "LEN-B": "pinged"
- },
  "2026-12-17": {
   "ACN": "pinged",
   "KMX": "pinged",
@@ -27,5 +18,8 @@
   "DRI": "pinged",
   "MTR": "small",
   "CSPI": "small"
+ },
+ "2026-12-21": {
+  "EBF": "small"
  }
 }
