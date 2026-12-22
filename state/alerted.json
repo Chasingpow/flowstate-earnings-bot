@@ -1,19 +1,4 @@
 {
- "2026-12-17": {
-  "ACN": "pinged",
-  "KMX": "pinged",
-  "GIS": "pinged",
-  "FDS": "pinged",
-  "FCELB": "small",
-  "NMTC": "small",
-  "MU": "pinged",
-  "GTIM": "small",
-  "SCHL": "small",
-  "AVO": "small",
-  "NKE": "pinged",
-  "FWDI": "small",
-  "BB": "pinged"
- },
  "2026-12-18": {
   "DRI": "pinged",
   "MTR": "small",
@@ -23,5 +8,8 @@
   "EBF": "small",
   "RFIL": "small",
   "OPTT": "small"
+ },
+ "2026-12-22": {
+  "KBH": "pinged"
  }
 }
