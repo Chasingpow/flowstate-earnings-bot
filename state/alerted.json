@@ -1,9 +1,4 @@
 {
- "2026-12-18": {
-  "DRI": "pinged",
-  "MTR": "small",
-  "CSPI": "small"
- },
  "2026-12-21": {
   "EBF": "small",
   "RFIL": "small",
@@ -11,5 +6,8 @@
  },
  "2026-12-22": {
   "KBH": "pinged"
+ },
+ "2026-12-23": {
+  "NCPLW": "small"
  }
 }
